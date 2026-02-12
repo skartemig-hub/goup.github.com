@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>GO UP</title>
+
+    <style>
+        body {
+            background-color: #111;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 40px;
+        }
+
+        h1 {
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #00ffcc;
+        }
+
+        p {
+            max-width: 700px;
+            margin: 20px auto;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        img {
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        .download-btn {
+            margin-top: 40px;
+            padding: 20px 50px;
+            font-size: 22px;
+            background-color: #00ffcc;
+            color: black;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .download-btn:hover {
+            background-color: #00ccaa;
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>GO UP</h1>
+<h2>2D Платформер</h2>
+
+<p><b>GO UP</b> — це динамічна 2D гра, у якій гравець повинен дістатися до фінішу якнайшвидше.</p>
+
+<p>У грі є таймер, який показує точний час проходження рівня. 
+Мета гравця — пройти рівень максимально швидко та без помилок.</p>
+
+<p>Після досягнення фінішу з’являється меню з результатом та кнопкою рестарту,
+щоб спробувати ще раз і покращити свій рекорд.</p>
+
+<h2>Скріншот гри</h2>
+<img src="game_image.jpg" width="500">
+
+<br>
+
+<a href="game(3)" download>
+    <button class="download-btn">⬇ Скачати гру</button>
+</a>
+
+</body>
+</html>
